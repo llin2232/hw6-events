@@ -1,0 +1,9 @@
+{
+  "events": [
+    { "Title": "Introduction to ASP.NET Core", "Location": "Room 101", "Time": "9:00AM" },
+    { "Title": "MVC Basics", "Location": "Room 102", "Time": "10:00AM" },
+    { "Title": "Working with JSON", "Location": "Room 103", "Time": "11:00AM" },
+    { "Title": "Building Web Applications", "Location": "Room 104", "Time": "1:00PM" },
+    { "Title": "ASP.NET Core Workshop", "Location": "Room 105", "Time": "2:00PM" }
+  ]
+}
